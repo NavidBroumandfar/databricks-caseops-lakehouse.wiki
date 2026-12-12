@@ -2,6 +2,11 @@
 
 I kept three records so a reviewer can trace an error back to the stage that introduced it. The same document identifier follows the source through the pipeline.
 
+<picture>
+  <source media="(max-width: 760px)" srcset="https://raw.githubusercontent.com/NavidBroumandfar/databricks-caseops-lakehouse/13de8c05faeb483dd965d6eca724d7a353c45d06/docs/visuals/workflow-mobile.svg">
+  <img width="100%" src="https://raw.githubusercontent.com/NavidBroumandfar/databricks-caseops-lakehouse/13de8c05faeb483dd965d6eca724d7a353c45d06/docs/visuals/workflow.svg" alt="Bronze, Silver and Gold keep the source traceable. Eligible records can leave the lakehouse. Exceptions go to review.">
+</picture>
+
 | Stage | What it preserves | Question to ask |
 | --- | --- | --- |
 | [Bronze](https://github.com/NavidBroumandfar/databricks-caseops-lakehouse/blob/main/src/pipelines/ingest_bronze.py) | Source metadata, parsed content and the Bronze record identifier | Did the parser recover the relevant section? |
